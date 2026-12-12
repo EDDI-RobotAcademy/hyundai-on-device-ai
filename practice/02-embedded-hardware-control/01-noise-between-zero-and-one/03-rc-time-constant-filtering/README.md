@@ -117,4 +117,4 @@ python3 lab4-sampling-and-design/sampling_lab.py draw all
 ## 이전·다음 차시와의 연결
 
 - **2차시 ["회로에는 반드시 이유가 있다"](../02-series-parallel-divider/README.md)** 의 분압과 부하 효과가 이번 Lab 3 `loaded-output`에서 다시 나온다. 정상 상태에서는 커패시터 전류가 0이라 R과 부하가 분압을 이룬다. 2차시 Lab 3의 ADC 계단이 이번 Lab 4 샘플링의 짝이다.
-- **다음 차시 "아날로그를 숫자로 바꾸는 대가" (ADC·샘플링·양자화)** 에서는 샘플링 속도와 해상도, 양자화 오차를 다룬다. Lab 4의 `alias-map`이 그 출발점이다.
+- **다음 차시 ["아날로그를 숫자로 바꾸는 대가"](../04-adc-sampling-quantization/README.md) (ADC·샘플링·양자화)** 에서는 샘플링 속도와 해상도, 양자화 오차를 다룬다. Lab 4의 `alias-map`이 그 출발점이다.

@@ -9,8 +9,11 @@
 | 01 | [`01-voltage-current-resistance`](01-noise-between-zero-and-one/01-voltage-current-resistance/) | 전기는 추측으로 다루지 않는다 - 전압, 전류, 저항, 옴의 법칙 | 작성됨 |
 | 02 | [`02-series-parallel-divider`](01-noise-between-zero-and-one/02-series-parallel-divider/) | 회로에는 반드시 이유가 있다 - 직렬·병렬 회로, 분압, 회로 해석 | 작성됨 |
 | 03 | [`03-rc-time-constant-filtering`](01-noise-between-zero-and-one/03-rc-time-constant-filtering/) | 신호를 그대로 믿으면 안 되는 이유 - RC 회로, 시정수, 필터링 | 작성됨 |
+| 04 | [`04-adc-sampling-quantization`](01-noise-between-zero-and-one/04-adc-sampling-quantization/) | 아날로그를 숫자로 바꾸는 대가 - ADC, 샘플링, 양자화 | 작성됨 |
+| 05 | [`05-pwm-duty-signal-analysis`](01-noise-between-zero-and-one/05-pwm-duty-signal-analysis/) | 켜고 끄는 것만으로 제어가 된다 - PWM, 듀티비, 신호 분석 | 작성됨 |
+| 06 | [`06-noise-filter-sensor-measurement`](01-noise-between-zero-and-one/06-noise-filter-sensor-measurement/) | 노이즈는 제거가 아니라 관리의 대상이다 - 필터 실험, 센서 측정 | 작성됨 |
 
-01~03차시는 Python 표준 라이브러리와 NumPy·Matplotlib만 쓰며, 1장 모듈 3 · 1차시 Lab 2의 `exercise_checker.py`를 점검기에서 불러 쓰므로 `practice/01-computing-foundations` 폴더를 함께 둔다. 02·03차시는 01차시 Lab 1의 점검 틀·그림 도구도 불러 쓴다. 모든 도구는 계산과 그림만 하고 GPIO·ADC·계측기·전원에 접근하지 않는다([01차시 README](01-noise-between-zero-and-one/01-voltage-current-resistance/README.md#작업-분류)).
+01~06차시는 Python 표준 라이브러리와 NumPy·Matplotlib만 쓰며, 1장 모듈 3 · 1차시 Lab 2의 `exercise_checker.py`를 점검기에서 불러 쓰므로 `practice/01-computing-foundations` 폴더를 함께 둔다. 02~06차시는 01차시 Lab 1의 점검 틀·그림 도구도 불러 쓰고, 04~06차시는 03차시 Lab 1의 RC 식도 불러 쓴다. 05·06차시의 `explore` 명령(06차시는 05차시 Lab 1의 슬라이더 창 도구를 불러 쓴다)은 화면이 있는 환경에서 슬라이더 창을 띄운다(창을 띄울 수 없으면 `--snapshot`으로 PNG 저장). 모든 도구는 계산과 그림만 하고 GPIO·ADC·계측기·전원에 접근하지 않는다([01차시 README](01-noise-between-zero-and-one/01-voltage-current-resistance/README.md#작업-분류)).
 
 ## 실물 회로와 장비
 
