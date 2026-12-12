@@ -1,0 +1,275 @@
+# Hyundai On-Device AI - cross-platform Git exclusions
+# Windows / Linux / macOS | C / C++ / Python / Flask / ROS2 / ESP-IDF
+# Only untracked files are affected; tracked files require separate handling.
+
+# 1. Local-only AI engineering governance (do not publish)
+/CLAUDE.md
+/CLAUDE.local.md
+/.claude/
+/governance/
+/tools/quality/
+/tests/governance/
+/config/quality/
+/docs/engineering/
+/docs/templates/
+/.github/CODEOWNERS
+/.github/PULL_REQUEST_TEMPLATE.md
+/.github/workflows/code-quality.yml
+/.github/workflows/governance-validation.yml
+/README.md
+/CONTRIBUTING.md
+/SECURITY.md
+/.editorconfig
+# The four documentation/configuration names above are reserved for the
+# local package. Existing tracked repository files are NOT untracked by this.
+/hyundai-on-device-ai-governance/
+/hyundai-on-device-ai-governance.zip
+/on-device-ai-governance/
+/on-device-ai-final/
+/on-device-ai-refined/
+/on-device-ai-hardened/
+# Local Claude rules in nested projects
+**/.claude/
+**/CLAUDE.local.md
+**/CLAUDE.md
+
+# 2. Windows metadata and temporary files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# 3. macOS metadata
+.DS_Store
+.AppleDouble/
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.DocumentRevisions-V100/
+.TemporaryItems/
+.VolumeIcon.icns
+__MACOSX/
+
+# 4. Linux and general editor temporary files
+*~
+.nfs*
+.directory
+.Trash-*/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.temp
+*.orig
+*.rej
+
+# 5. Local IDE and debugger settings
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.code-workspace
+.ccls-cache/
+.cache/clangd/
+.gdb_history
+.lldb-history
+
+# 6. Python bytecode, environments, packaging and analysis caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.envdir/
+virtualenv/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+pip-wheel-metadata/
+.ipynb_checkpoints/
+
+# 7. C / C++ / CUDA build outputs (keep source and build definitions)
+build/
+build-*/
+cmake-build-*/
+_build/
+_build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+compile_commands.json
+.ninja_deps
+.ninja_log
+*.o
+*.obj
+*.lo
+*.d
+*.gch
+*.pch
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# 8. Embedded / ESP-IDF / PlatformIO generated or machine-specific outputs
+.pio/
+.pioenvs/
+.piolibdeps/
+managed_components/
+sdkconfig.old
+sdkconfig.backup
+sdkconfig.local
+*.elf
+*.hex
+*.uf2
+*.map
+# Keep sdkconfig, sdkconfig.defaults, partitions.csv, dependencies.lock,
+# idf_component.yml and all source/header files under version control.
+
+# 9. ROS2 / colcon local workspace outputs
+install/
+log/
+.colcon/
+.colcon_install_layout
+*.bag
+*.bag.active
+*.mcap
+*.db3
+*.db3-wal
+*.db3-shm
+# Keep package.xml, launch files, URDF, messages, services and action definitions.
+
+# 10. Flask / local service runtime
+instance/
+.webassets-cache/
+flask_session/
+*.pid
+*.sock
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# 11. AI training / inference runtime outputs
+runs/
+wandb/
+mlruns/
+lightning_logs/
+checkpoints/
+artifacts/
+model_cache/
+.huggingface/
+*.engine
+*.plan
+*.trt
+*.tfevents.*
+*.ckpt
+# Keep intentional datasets, model definitions, ONNX files and fixture assets
+# unless the project explicitly classifies them as private or generated.
+
+# 12. Profiling, crash dumps and transient captures
+*.trace
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.nvvp
+*.pcap
+*.pcapng
+*.dmp
+core
+core.[0-9]*
+
+# 13. Secrets, local credentials and private configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+credentials.json
+service-account*.json
+service_account*.json
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.toml
+secrets/
+.npmrc.local
+.pypirc
+.netrc
+# Never place real secrets in an example/template file.
+
+# 14. Optional frontend tooling for Flask/WebRTC
+node_modules/
+.npm/
+.pnpm-store/
+.parcel-cache/
+.vite/
+dist/
+.next/
+coverage/
+
+# 15. Local-only scratch and private exports
+.local/
+scratch/
+private/

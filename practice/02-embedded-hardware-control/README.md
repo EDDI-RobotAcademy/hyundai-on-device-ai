@@ -1,0 +1,26 @@
+# 2장 · 가설에 전원을 꽂는다 (Embedded Systems & Hardware Control)
+
+1장에서 "이 장비에서 이 작업이 될지"를 판단했다면, 2장에서는 그 판단을 **전압·전류·타이밍·통신 신호를 다루는 실제 회로와 장치**로 옮긴다. 코드가 맞아도 회로가 틀리면 아무 일도 일어나지 않거나, 장치가 상한다.
+
+## 모듈 1 · 0과 1 사이에는 잡음이 산다 — `01-noise-between-zero-and-one`
+
+| 차시 | 폴더 | 제목 | 상태 |
+| --- | --- | --- | --- |
+| 01 | [`01-voltage-current-resistance`](01-noise-between-zero-and-one/01-voltage-current-resistance/) | 전기는 추측으로 다루지 않는다 - 전압, 전류, 저항, 옴의 법칙 | 작성됨 |
+| 02 | [`02-series-parallel-divider`](01-noise-between-zero-and-one/02-series-parallel-divider/) | 회로에는 반드시 이유가 있다 - 직렬·병렬 회로, 분압, 회로 해석 | 작성됨 |
+| 03 | [`03-rc-time-constant-filtering`](01-noise-between-zero-and-one/03-rc-time-constant-filtering/) | 신호를 그대로 믿으면 안 되는 이유 - RC 회로, 시정수, 필터링 | 작성됨 |
+
+01~03차시는 Python 표준 라이브러리와 NumPy·Matplotlib만 쓰며, 1장 모듈 3 · 1차시 Lab 2의 `exercise_checker.py`를 점검기에서 불러 쓰므로 `practice/01-computing-foundations` 폴더를 함께 둔다. 02·03차시는 01차시 Lab 1의 점검 틀·그림 도구도 불러 쓴다. 모든 도구는 계산과 그림만 하고 GPIO·ADC·계측기·전원에 접근하지 않는다([01차시 README](01-noise-between-zero-and-one/01-voltage-current-resistance/README.md#작업-분류)).
+
+## 실물 회로와 장비
+
+2장부터는 실물 회로를 다루는 차시가 생긴다. 저장소의 도구는 **장비 없이 실행되는 부분**(계산, 그림, 가상 장치)만 검증한다.
+
+- 실물 배선·전원 투입·GPIO 출력은 **강사 안내가 있을 때만** 한다. 전원을 끈 상태에서 배선을 확인하고, 저전압(3.3V 등)에서 시작한다.
+- Raspberry Pi GPIO는 3.3V 로직이다. 5V 신호를 직접 입력하지 않고, LED에는 전류 제한 저항을 넣고, 모터·릴레이를 핀 하나로 직접 구동하지 않는다(01차시 본문 17절).
+- 가정용 교류 전원(220V)은 이 과정에서 다루지 않는다.
+- 실물에서 잰 값과 이 저장소의 이론값·합성 값은 worksheet에 **구분해서** 적는다.
+
+## 실습 환경
+
+1장의 [공통 실습 환경](../01-computing-foundations/README.md#공통-실습-환경)과 [Windows에서 실행하기](../01-computing-foundations/README.md#windows에서-실행하기)를 그대로 따른다(`python3` → `python`, 한글 출력은 `$env:PYTHONUTF8 = '1'`).

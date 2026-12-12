@@ -1,0 +1,85 @@
+# 실습 중 생성되는 빌드 산출물 (소스와 README만 버전 관리한다)
+*.o
+*.s
+__pycache__/
+*.pyc
+
+# 실습 실행 파일 (Windows 호스트에서는 .exe가 붙는다)
+*.exe
+**/lab4-cpi-clock/dependency_chain
+**/lab1-address-and-value/address_and_value
+**/lab2-process-memory-map/memory_map
+**/lab2-process-memory-map/memory_map_O2
+**/lab3-memory-faults/memory_faults_plain
+**/lab3-memory-faults/memory_faults_asan
+**/lab4-access-and-copy-cost/access_pattern
+**/lab2-latency-ladder/memory_latency
+**/lab3-access-order/matrix_order
+**/lab3-access-order/cache_line_stride
+**/lab4-cores-and-cache/false_sharing
+**/lab2-same-source-different-code/isa_features_baseline
+**/lab2-same-source-different-code/isa_features_extended
+**/lab3-core-scaling/core_scaling
+**/lab4-bottleneck-and-sustained/sustained_load
+**/lab2-periodic-jitter/periodic_jitter
+**/lab2-fork-and-exec/process_lifecycle
+**/lab3-threads-share-and-race/thread_anatomy
+**/lab3-threads-share-and-race/race_counter
+**/lab3-threads-share-and-race/race_counter_tsan
+**/lab3-time-slices-and-switch-cost/time_slice_observer
+**/lab3-time-slices-and-switch-cost/thread_handoff
+**/lab2-system-call-cost/syscall_cost
+**/lab3-copy-on-write-and-protection/memory_protection
+
+# 05 차시 측정 기록 (장비 환경 정보가 들어 있다. 결과는 worksheet에 옮겨 적는다)
+**/05-measure-not-spec/**/*.json
+**/05-measure-not-spec/**/comparison-table.md
+
+# 06 차시 측정 기록과 프로파일 산출물
+**/06-find-the-bottleneck/**/*.json
+**/06-find-the-bottleneck/**/*.perf.data
+**/06-find-the-bottleneck/**/*.perf.data.old
+**/06-find-the-bottleneck/**/tegrastats-*.log
+
+# M3-05 시각화 실습이 저장하는 그림 (worksheet에 숫자와 함께 설명한다)
+**/05-visualization/**/figures/
+**/05-visualization/**/*.png
+
+# M3-06 이미지 실습이 저장하는 그림 (본인 사진의 처리 결과가 들어갈 수 있다)
+**/06-image-is-matrix/**/outputs/
+**/06-image-is-matrix/**/*.png
+**/06-image-is-matrix/**/*.jpg
+
+# M3-07 영상 실습이 만드는 영상과 결과 (sample_video.py로 다시 만든다)
+**/07-frames-and-video/**/assets/
+**/07-frames-and-video/**/outputs/
+**/07-frames-and-video/**/*.mp4
+**/07-frames-and-video/**/*.avi
+**/07-frames-and-video/**/*.png
+
+# M3-08 C 실습의 실행 파일 (make clean으로 지운다)
+**/08-c-pointers/lab1-pointer-basics/check_pointer_exercises
+**/08-c-pointers/lab2-arrays-and-bounds/check_array_exercises
+**/08-c-pointers/lab3-lifetime-and-tools/pointer_faults_plain
+**/08-c-pointers/lab3-lifetime-and-tools/pointer_faults_asan
+**/08-c-pointers/lab3-lifetime-and-tools/check_sample_buffer
+**/08-c-pointers/lab3-lifetime-and-tools/check_sample_buffer_asan
+**/08-c-pointers/lab4-struct-and-sensor/struct_layout
+**/08-c-pointers/lab4-struct-and-sensor/check_sensor
+
+# M3-09 C 실습의 실행 파일 (make clean으로 지운다)
+**/09-bits-move-hardware/lab1-bits-and-masks/check_bit_exercises
+**/09-bits-move-hardware/lab2-fields-and-bytes/check_byte_exercises
+**/09-bits-move-hardware/lab3-packet-parser/check_sensor_packet
+**/09-bits-move-hardware/lab3-packet-parser/packet_demo
+**/09-bits-move-hardware/lab3-packet-parser/assert_demo
+**/09-bits-move-hardware/lab3-packet-parser/assert_demo_failing
+**/09-bits-move-hardware/lab3-packet-parser/assert_demo_ndebug
+
+# 2장 모듈 1 · 1차시 그림 (각 Lab의 figures/, bands.png)
+**/01-voltage-current-resistance/**/figures/
+**/01-voltage-current-resistance/**/*.png
+# 2장 모듈 1 · 2차시 그림 (각 Lab의 figures/)
+**/02-series-parallel-divider/**/figures/
+# 2장 모듈 1 · 3차시 그림 (각 Lab의 figures/)
+**/03-rc-time-constant-filtering/**/figures/

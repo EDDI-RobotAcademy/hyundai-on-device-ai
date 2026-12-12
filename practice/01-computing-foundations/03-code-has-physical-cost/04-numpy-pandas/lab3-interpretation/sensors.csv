@@ -1,0 +1,4 @@
+sensor,location,unit
+A,line-1,celsius
+B,line-2,celsius
+C,line-1,fahrenheit

@@ -1,0 +1,7 @@
+﻿# 교육용 오류 예제 (본문 15절): 종료 조건이 바뀌지 않는다. python3로 직접 실행하지 않는다
+# trace_flow.py가 단계 한도에서 멈춰 준다:
+#   python3 ../lab2-conditions-and-trace/trace_flow.py examples/04_infinite_while.txt --max-steps 30
+count = 0
+
+while count < 3:
+    print(count)

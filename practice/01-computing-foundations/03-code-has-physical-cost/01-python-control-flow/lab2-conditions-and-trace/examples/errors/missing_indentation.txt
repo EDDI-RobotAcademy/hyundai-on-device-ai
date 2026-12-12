@@ -1,0 +1,5 @@
+# 교육용 오류 예제 (본문 20절 ②): 일부러 IndentationError를 낸다. 정상 코드로 쓰지 않는다
+score = 75
+
+if score >= 60:
+print("통과")
