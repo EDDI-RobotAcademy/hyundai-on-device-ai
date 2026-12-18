@@ -15,6 +15,27 @@
 
 01~06차시는 Python 표준 라이브러리와 NumPy·Matplotlib만 쓰며, 1장 모듈 3 · 1차시 Lab 2의 `exercise_checker.py`를 점검기에서 불러 쓰므로 `practice/01-computing-foundations` 폴더를 함께 둔다. 02~06차시는 01차시 Lab 1의 점검 틀·그림 도구도 불러 쓰고, 04~06차시는 03차시 Lab 1의 RC 식도 불러 쓴다. 05·06차시의 `explore` 명령(06차시는 05차시 Lab 1의 슬라이더 창 도구를 불러 쓴다)은 화면이 있는 환경에서 슬라이더 창을 띄운다(창을 띄울 수 없으면 `--snapshot`으로 PNG 저장). 모든 도구는 계산과 그림만 하고 GPIO·ADC·계측기·전원에 접근하지 않는다([01차시 README](01-noise-between-zero-and-one/01-voltage-current-resistance/README.md#작업-분류)).
 
+## 모듈 2 · 핀 하나, 타이밍 하나가 시스템을 바꾼다 — `02-one-pin-one-timing`
+
+| 차시 | 폴더 | 제목 | 상태 |
+| --- | --- | --- | --- |
+| 01 | [`01-clock-pll-timing`](02-one-pin-one-timing/01-clock-pll-timing/) | MCU의 시간은 누가 결정하는가 - Clock, PLL, 타이밍 | 작성됨 |
+| 02 | [`02-gpio-pull-up-pull-down`](02-one-pin-one-timing/02-gpio-pull-up-pull-down/) | GPIO는 단순한 스위치가 아니다 - 입출력 회로, 풀업, 풀다운 | 작성됨 |
+| 03 | [`03-timer-pwm-periodic-control`](02-one-pin-one-timing/03-timer-pwm-periodic-control/) | 정밀한 제어는 타이밍에서 시작된다 - Timer, PWM, 주기 제어 | 작성됨 |
+
+01차시는 모듈 1의 점검 틀·그림 도구(01차시 Lab 1)와 슬라이더 창 도구(05차시 Lab 1)를 불러 쓰므로 `01-noise-between-zero-and-one`과 `practice/01-computing-foundations` 폴더를 함께 둔다. 새로 생긴 `animate` 명령은 나노초 단위의 클록·타이머·UART 동작을 느린 애니메이션으로 보여 준다. 창을 띄울 수 없으면 `--save 파일.gif`로 저장하며, GIF 저장에는 Matplotlib과 함께 설치되는 Pillow를 쓴다. Raspberry Pi용 측정 도구 두 개(`pi_clock_probe.py`, `periodic_loop_probe.py`)는 클록 정보를 **읽고** 시계를 재기만 한다. GPIO·UART·클록 설정에 접근하지 않는다([01차시 README](02-one-pin-one-timing/01-clock-pll-timing/README.md#작업-분류)).
+
+02차시는 Raspberry Pi를 **가정한 시뮬레이션만** 한다. GPIO에 접근하지 않고 gpiozero를 불러오지 않는다. 떠 있는 핀, 풀 저항, Open-Drain 공유선, 접점 바운스, 부팅 중 핀 상태를 계산·그림·슬라이더 창·느린 애니메이션으로 본다. 01차시의 `animation_tool.py`와 `clock_model.py`를 불러 쓰므로 `01-clock-pll-timing` 폴더를 함께 둔다. 실물 Raspberry Pi에서 버튼·LED를 연결하는 실습은 별도의 실물 실습에서 한다([02차시 README](02-one-pin-one-timing/02-gpio-pull-up-pull-down/README.md#작업-분류)).
+
+03차시도 Raspberry Pi를 **가정한 시뮬레이션만** 한다. 타이머 레지스터·GPIO·PWM·계측기에 접근하지 않는다. 다음을 계산·그림·슬라이더 창·느린 애니메이션으로 본다.
+- 타이머 알람과 ISR 지연
+- `delay()`와 비차단 주기 실행
+- 비교값 PWM과 LED·서보 부하
+- 가상 로직 애널라이저 측정
+- 센서 → 판단 → PWM 지연
+
+02차시처럼 01차시의 `animation_tool.py`와 `clock_model.py`를 불러 쓴다. 본문의 Arduino-ESP32 코드는 저장소에 넣지 않았고 실행하지 않았다([03차시 README](02-one-pin-one-timing/03-timer-pwm-periodic-control/README.md#작업-분류)).
+
 ## 실물 회로와 장비
 
 2장부터는 실물 회로를 다루는 차시가 생긴다. 저장소의 도구는 **장비 없이 실행되는 부분**(계산, 그림, 가상 장치)만 검증한다.

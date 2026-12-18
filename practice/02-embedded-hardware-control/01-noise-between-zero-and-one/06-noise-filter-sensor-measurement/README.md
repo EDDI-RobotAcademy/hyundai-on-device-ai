@@ -159,4 +159,4 @@ python3 lab4-deciding-with-noise/decision_lab.py draw all
 - **3차시 ["신호를 그대로 믿으면 안 되는 이유"](../03-rc-time-constant-filtering/README.md)** 에서 RC의 시정수와 차단 주파수를 배웠다. 이번 Lab 2는 같은 RC를 ADC 앞에 두고, 샘플링과 함께 무엇을 막는지 본다.
 - **4차시 ["아날로그를 숫자로 바꾸는 대가"](../04-adc-sampling-quantization/README.md)** 의 에일리어싱·양자화가 이번 Lab 1(`four-kinds`의 양자화)과 Lab 2(접혀 들어온 간섭)의 출발점이다.
 - **5차시 ["켜고 끄는 것만으로 제어가 된다"](../05-pwm-duty-signal-analysis/README.md)** Lab 2의 `noise-and-threshold`(문턱 하나의 가짜 에지)와 이번 Lab 4의 채터링·히스테리시스는 같은 문제다. 슬라이더 창 도구도 5차시에서 가져왔다.
-- **다음 차시 "MCU의 시간은 누가 결정하는가"** 에서는 클록·타이머·PLL로 넘어간다. 이번 차시에서 "20Hz로 읽는다"고 가정한 샘플링 간격을 누가 어떻게 지키는지가 다음 질문이다.
+- **다음 차시 ["MCU의 시간은 누가 결정하는가"](../../02-one-pin-one-timing/01-clock-pll-timing/README.md)** (모듈 2 · 1차시)에서는 클록·타이머·PLL로 넘어간다. 이번 차시에서 "20Hz로 읽는다"고 가정한 샘플링 간격을 누가 어떻게 지키는지가 다음 질문이다.
