@@ -83,3 +83,15 @@ __pycache__/
 **/02-series-parallel-divider/**/figures/
 # 2장 모듈 1 · 3차시 그림 (각 Lab의 figures/)
 **/03-rc-time-constant-filtering/**/figures/
+# 2장 모듈 1 · 4차시 그림 (각 Lab의 figures/)
+**/04-adc-sampling-quantization/**/figures/
+# 2장 모듈 1 · 5차시 그림 (각 Lab의 figures/)
+**/05-pwm-duty-signal-analysis/**/figures/
+# 2장 모듈 1 · 6차시 그림 (각 Lab의 figures/)
+**/06-noise-filter-sensor-measurement/**/figures/
+# 2장 모듈 2 · 1차시 그림 (각 Lab의 figures/)
+**/01-clock-pll-timing/**/figures/
+# 2장 모듈 2 · 2차시 그림 (각 Lab의 figures/)
+**/02-gpio-pull-up-pull-down/**/figures/
+# 2장 모듈 2 · 3차시 그림 (각 Lab의 figures/)
+**/03-timer-pwm-periodic-control/**/figures/
