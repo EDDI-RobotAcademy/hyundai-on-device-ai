@@ -195,4 +195,4 @@ python3 lab4-measuring-timing-and-pipeline/timing_measurement_lab.py draw all
 - **이전 차시 ["MCU의 시간은 누가 결정하는가"](../01-clock-pll-timing/README.md)** 에서 클록이 얼마나 정확한지를 봤다. 이번에는 그 클록으로 무엇을 언제 하는지를 본다.
 - **이전 차시 ["GPIO는 단순한 스위치가 아니다"](../02-gpio-pull-up-pull-down/README.md)** 의 LED 직렬 저항과 모터 드라이버가 이번 Lab 3의 PWM 부하로 이어진다. 디바운스의 "몇 ms마다 읽는가"는 Lab 2의 주기 실행으로 이어진다.
 - **모듈 1 · 5차시 ["켜고 끄는 것만으로 제어가 된다"](../../01-noise-between-zero-and-one/05-pwm-duty-signal-analysis/README.md)** 의 듀티·평균 개념을 Lab 3이 카운터·비교값 수준에서 다시 본다.
-- **다음 차시 "서로 다른 장치는 어떻게 같은 말을 할까? — UART·I²C·SPI"** 에서는 MCU 내부의 시간이 아니라 장치 사이에서 클록과 데이터가 어떤 약속으로 전달되는지를 다룬다. 실물 Raspberry Pi에서 PWM·버튼·LED를 연결하는 실습은 별도의 실물 실습에서 한다.
+- **다음 차시 ["디바이스는 어떻게 대화하는가 — UART, I²C 통신"](../04-uart-i2c-communication/README.md)** 에서는 MCU 내부의 시간이 아니라 장치 사이에서 클록과 데이터가 어떤 약속으로 전달되는지를 다룬다. 실물 Raspberry Pi에서 PWM·버튼·LED를 연결하는 실습은 별도의 실물 실습에서 한다.

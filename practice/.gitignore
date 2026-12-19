@@ -95,3 +95,7 @@ __pycache__/
 **/02-gpio-pull-up-pull-down/**/figures/
 # 2장 모듈 2 · 3차시 그림 (각 Lab의 figures/)
 **/03-timer-pwm-periodic-control/**/figures/
+# 2장 모듈 2 · 4차시 그림 (각 Lab의 figures/)
+**/04-uart-i2c-communication/**/figures/
+# 2장 모듈 2 · 5차시 그림 (각 Lab의 figures/)
+**/05-spi-bus-comparison-interfaces/**/figures/
